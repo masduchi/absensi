@@ -1,0 +1,658 @@
+Log debug pengiriman WA dari AbsenModel.php
+2025-08-28 04:57:14 Masuk fungsi absenManual: UID=BABBE37B, status=Hadir, alasan=
+2025-08-28 04:57:16 Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\AbsenModel.php
+    [line] => 24
+)
+
+2025-08-28 05:00:01 Masuk fungsi absenManual: UID=BABBE37B, status=Hadir, alasan=
+2025-08-28 05:00:03 Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\AbsenModel.php
+    [line] => 24
+)
+
+2025-08-28 05:02:37 Masuk fungsi absenManual: UID=BABBE37B, status=Hadir, alasan=
+2025-08-28 05:02:38 Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\AbsenModel.php
+    [line] => 24
+)
+
+2025-08-28 05:17:10 Masuk fungsi absenManual: UID=BABBE37B, status=Hadir, alasan=
+2025-08-28 05:17:12 Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\AbsenModel.php
+    [line] => 24
+)
+
+2025-08-28 05:22:24 Masuk fungsi absenManual: UID=AB388873, status=Hadir, alasan=
+2025-08-28 05:22:24 Masuk fungsi absenManual: UID=AB388874, status=Hadir, alasan=
+2025-08-28 05:22:24 Masuk fungsi absenManual: UID=BABBE37B, status=Hadir, alasan=
+2025-08-28 05:22:26 Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\AbsenModel.php
+    [line] => 24
+)
+
+2025-08-28 05:23:12 Masuk fungsi absenManual: UID=BABBE37B, status=Hadir, alasan=
+2025-08-28 05:23:13 Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\AbsenModel.php
+    [line] => 24
+)
+
+2025-08-28 10:38:54 Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\AbsenModel.php
+    [line] => 24
+)
+
+2025-08-28 10:43:48 Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\AbsenModel.php
+    [line] => 24
+)
+
+2025-08-28 11:00:21 Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\AbsenModel.php
+    [line] => 24
+)
+
+2025-08-28 16:29:36 [API] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed!
+    [file] => C:\xampp\htdocs\rfid\app\models\ApiAbsenModel.php
+    [line] => 19
+)
+
+2025-08-28 16:29:45 [API] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed!
+    [file] => C:\xampp\htdocs\rfid\app\models\ApiAbsenModel.php
+    [line] => 19
+)
+
+2025-08-28 16:29:58 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5F4417D3936FA"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih Zakaria, Anda telah absen datang pada 16:29."}},"messageTimestamp":"1756373399","status":"PENDING"}}
+2025-08-28 16:34:01 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5E774AB557F9D"},"message":{"extendedTextMessage":{"text":"Terima kasih zaka, Anda telah absen pulang pada 16:34."}},"messageTimestamp":"1756373642","status":"PENDING"}}
+2025-08-28 16:34:14 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5133648039708"},"message":{"extendedTextMessage":{"text":"Terima kasih Zakaria, Anda telah absen pulang pada 16:34."}},"messageTimestamp":"1756373655","status":"PENDING"}}
+2025-08-28 16:45:33 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE50181E5D33930"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih zaka, Anda telah absen datang pada 16:45."}},"messageTimestamp":"1756374333","status":"PENDING"}}
+2025-08-28 16:45:36 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE529633E6795A5"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih Zakaria, Anda telah absen datang pada 16:45."}},"messageTimestamp":"1756374336","status":"PENDING"}}
+2025-08-28 16:45:49 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE568F826840A02"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih zaka, Anda telah absen datang pada 16:45."}},"messageTimestamp":"1756374350","status":"PENDING"}}
+2025-08-28 16:45:53 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5955C91B61B86"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih Zakaria, Anda telah absen datang pada 16:45."}},"messageTimestamp":"1756374353","status":"PENDING"}}
+2025-08-28 16:46:16 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE53EE38BCFA9A6"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih zaka, Anda telah absen datang pada 16:46."}},"messageTimestamp":"1756374376","status":"PENDING"}}
+2025-08-28 16:48:34 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5D10184CF6E10"},"message":{"extendedTextMessage":{"text":"Hai, Terima kasih zaka, Anda telah absen pulang pada 16:48."}},"messageTimestamp":"1756374514","status":"PENDING"}}
+2025-08-28 16:48:37 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE56D26C359F1C5"},"message":{"extendedTextMessage":{"text":"Hai, Terima kasih Zakaria, Anda telah absen pulang pada 16:48."}},"messageTimestamp":"1756374517","status":"PENDING"}}
+2025-08-28 20:01:07 [API] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed!
+    [file] => C:\xampp\htdocs\rfid\app\models\ApiAbsenModel.php
+    [line] => 19
+)
+
+2025-08-28 20:01:16 [API] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed!
+    [file] => C:\xampp\htdocs\rfid\app\models\ApiAbsenModel.php
+    [line] => 19
+)
+
+2025-08-28 20:02:36 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5A3EFC911B9D9"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih Zakaria kelas {kelas}, Anda telah absen datang pada 20:02."}},"messageTimestamp":"1756386156","status":"PENDING"}}
+2025-08-28 20:02:42 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE501F253F37329"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih zaka kelas {kelas}, Anda telah absen datang pada 20:02."}},"messageTimestamp":"1756386162","status":"PENDING"}}
+2025-08-28 20:09:57 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5E863068F7801"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih Zakaria kelas , Anda telah absen datang pada 20:09."}},"messageTimestamp":"1756386597","status":"PENDING"}}
+2025-08-28 20:10:00 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5FF15BBC429F3"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih zaka kelas , Anda telah absen datang pada 20:09."}},"messageTimestamp":"1756386600","status":"PENDING"}}
+2025-08-28 20:29:41 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5B067A44E0B63"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih Zakaria kelas 11, Anda telah absen datang pada 20:29. hahaah"}},"messageTimestamp":"1756387781","status":"PENDING"}}
+2025-08-28 20:29:46 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE50222203986F2"},"message":{"extendedTextMessage":{"text":"Halo, Terima kasih zaka kelas 10, Anda telah absen datang pada 20:29. hahaah"}},"messageTimestamp":"1756387786","status":"PENDING"}}
+2025-08-28 20:36:09 [API] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed!
+    [file] => C:\xampp\htdocs\rfid\app\models\ApiAbsenModel.php
+    [line] => 19
+)
+
+2025-08-28 20:36:39 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE58756B11CD4C4"},"message":{"extendedTextMessage":{"text":"Assalamu’alaikum Wr. Wb.\r\n\r\nYth. Bapak/Ibu Orang Tua/Wali dari Zakaria, dengan ini kami informasikan bahwa siswa atas nama Zakaria dari kelas 11 pada hari ini tercatat absen pulang di sekolah pada 20:36. \r\nDemikian pemberitahuan ini kami sampaikan. A"}},"messageTimestamp":"1756388199","status":"PENDING"}}
+2025-08-28 20:36:42 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE59313B4F5AE5D"},"message":{"extendedTextMessage":{"text":"Assalamu’alaikum Wr. Wb.\r\n\r\nYth. Bapak/Ibu Orang Tua/Wali dari zaka, dengan ini kami informasikan bahwa siswa atas nama zaka dari kelas 10 pada hari ini tercatat absen pulang di sekolah pada 20:36. \r\nDemikian pemberitahuan ini kami sampaikan. A"}},"messageTimestamp":"1756388202","status":"PENDING"}}
+2025-08-28 20:44:26 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5252F7BA13F47"},"message":{"extendedTextMessage":{"text":"Assalamu’alaikum Wr. Wb.\r\nYth. Bapak/Ibu Orang Tua/Wali dari zaka, dengan ini kami informasikan bahwa siswa atas nama zaka dari kelas 10 pada hari ini tercatat absen datang di sekolah pada 20:44. \r\nDemikian pemberitahuan ini kami sampaikan. \r\nWassalamu'alaikum Wr. Wb."}},"messageTimestamp":"1756388666","status":"PENDING"}}
+2025-08-28 20:44:29 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5E8BA502163A5"},"message":{"extendedTextMessage":{"text":"Assalamu’alaikum Wr. Wb.\r\nYth. Bapak/Ibu Orang Tua/Wali dari Zakaria, dengan ini kami informasikan bahwa siswa atas nama Zakaria dari kelas 11 pada hari ini tercatat absen datang di sekolah pada 20:44. \r\nDemikian pemberitahuan ini kami sampaikan. \r\nWassalamu'alaikum Wr. Wb."}},"messageTimestamp":"1756388669","status":"PENDING"}}
+2025-08-29 17:05:23 [API] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed!
+    [file] => C:\xampp\htdocs\rfid\app\models\ApiAbsenModel.php
+    [line] => 19
+)
+
+2025-08-29 17:05:54 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5234DC208B2D6"},"message":{"extendedTextMessage":{"text":"Terima kasih Agus Salim kelas 10C, Anda telah absen pulang pada 17:05."}},"messageTimestamp":"1756461955","status":"PENDING"}}
+2025-08-29 17:05:58 [API] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE58A7976125DB6"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen pulang pada 17:05."}},"messageTimestamp":"1756461958","status":"PENDING"}}
+2025-09-01 16:22:27 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE58028AFE450D6"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas (kelas), Anda telah absen datang pada 16:22."}},"messageTimestamp":"1756718547","status":"PENDING"}}
+2025-09-01 16:22:28 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE51985F7ABE657"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas (kelas), Anda telah absen datang pada 16:22."}},"messageTimestamp":"1756718548","status":"PENDING"}}
+2025-09-01 16:22:29 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE57286961953FE"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas (kelas), Anda telah absen datang pada 16:22."}},"messageTimestamp":"1756718549","status":"PENDING"}}
+2025-09-01 16:25:56 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5FBF763C66555"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 16:25."}},"messageTimestamp":"1756718756","status":"PENDING"}}
+2025-09-01 16:25:57 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE58DD941FB1F7F"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 16:25."}},"messageTimestamp":"1756718757","status":"PENDING"}}
+2025-09-01 16:25:58 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE565C18EEDAF82"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 16:25."}},"messageTimestamp":"1756718758","status":"PENDING"}}
+2025-09-01 16:26:23 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE58577FBEC4BD5"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 16:26."}},"messageTimestamp":"1756718783","status":"PENDING"}}
+2025-09-01 16:27:32 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5447D9C386814"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 16:27."}},"messageTimestamp":"1756718852","status":"PENDING"}}
+2025-09-01 16:27:33 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE52628C0235B91"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 16:27."}},"messageTimestamp":"1756718853","status":"PENDING"}}
+2025-09-01 16:28:34 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE596A4F9CFEF7D"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 16:28."}},"messageTimestamp":"1756718914","status":"PENDING"}}
+2025-09-01 16:28:35 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5B4547D19A84E"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 16:28."}},"messageTimestamp":"1756718915","status":"PENDING"}}
+2025-09-01 16:28:36 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE55F1EC1F465F1"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 16:28."}},"messageTimestamp":"1756718915","status":"PENDING"}}
+2025-09-01 16:28:37 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE52AF6367C57B8"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 16:28."}},"messageTimestamp":"1756718916","status":"PENDING"}}
+2025-09-01 16:28:37 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5541B5CED34FD"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 16:28."}},"messageTimestamp":"1756718917","status":"PENDING"}}
+2025-09-01 16:30:57 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 105
+)
+
+2025-09-01 16:30:58 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 105
+)
+
+2025-09-01 16:30:58 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 105
+)
+
+2025-09-01 16:49:31 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 123
+)
+
+2025-09-01 16:49:32 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 123
+)
+
+2025-09-01 17:22:29 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 105
+)
+
+2025-09-01 17:22:29 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 105
+)
+
+2025-09-01 17:22:30 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 503 Service Unavailable
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 105
+)
+
+2025-09-01 17:22:31 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 105
+)
+
+2025-09-01 17:22:31 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 105
+)
+
+2025-09-01 21:24:18 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 110
+)
+
+2025-09-01 21:24:18 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 110
+)
+
+2025-09-01 21:24:19 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 110
+)
+
+2025-09-01 21:24:20 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 110
+)
+
+2025-09-01 21:24:21 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 110
+)
+
+2025-09-01 21:24:21 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 110
+)
+
+2025-09-01 21:24:23 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 110
+)
+
+2025-09-01 21:24:23 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 110
+)
+
+2025-09-01 21:24:24 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 503 Service Unavailable
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 110
+)
+
+2025-09-01 21:24:25 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 110
+)
+
+2025-09-01 21:44:35 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 109
+)
+
+2025-09-01 21:44:35 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 109
+)
+
+2025-09-01 21:44:36 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 109
+)
+
+2025-09-01 21:54:49 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 109
+)
+
+2025-09-01 21:55:35 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 109
+)
+
+2025-09-01 21:55:36 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 109
+)
+
+2025-09-01 21:55:37 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5423D52196293"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 21:55."}},"messageTimestamp":"1756738537","status":"PENDING"}}
+2025-09-01 21:55:38 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5B802E612FD83"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 21:55."}},"messageTimestamp":"1756738538","status":"PENDING"}}
+2025-09-01 21:55:39 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5F244CF894386"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 21:55."}},"messageTimestamp":"1756738539","status":"PENDING"}}
+2025-09-01 21:55:40 [SCANQR] Sukses kirim ke 08985646351: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5EB2FE685452C"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 21:55."}},"messageTimestamp":"1756738540","status":"PENDING"}}
+2025-09-01 21:55:42 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 109
+)
+
+2025-09-01 21:55:42 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 109
+)
+
+2025-09-01 21:55:43 [SCANQR] Gagal kirim ke 08985646351: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 109
+)
+
+2025-09-01 22:07:06 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 113
+)
+
+2025-09-01 22:07:08 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE57878DAE34B09"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:07."}},"messageTimestamp":"1756739228","status":"PENDING"}}
+2025-09-01 22:10:12 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 113
+)
+
+2025-09-01 22:10:14 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5B59F98C22627"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:10."}},"messageTimestamp":"1756739414","status":"PENDING"}}
+2025-09-01 22:10:15 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE53D28F7D7FA2C"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:10."}},"messageTimestamp":"1756739415","status":"PENDING"}}
+2025-09-01 22:27:54 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 113
+)
+
+2025-09-01 22:27:56 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE50CDF71EBE52A"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:27."}},"messageTimestamp":"1756740476","status":"PENDING"}}
+2025-09-01 22:27:56 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5B111A39EA388"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:27."}},"messageTimestamp":"1756740477","status":"PENDING"}}
+2025-09-01 22:27:57 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5D35E83C35731"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:27."}},"messageTimestamp":"1756740478","status":"PENDING"}}
+2025-09-01 22:28:53 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 113
+)
+
+2025-09-01 22:28:55 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE583C0B419E3CA"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:28."}},"messageTimestamp":"1756740535","status":"PENDING"}}
+2025-09-01 22:28:56 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE58CD523A91822"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:28."}},"messageTimestamp":"1756740536","status":"PENDING"}}
+2025-09-01 22:28:58 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE58FA3B8AC5EC2"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:28."}},"messageTimestamp":"1756740538","status":"PENDING"}}
+2025-09-01 22:28:59 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5C4FCD942B67F"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:28."}},"messageTimestamp":"1756740539","status":"PENDING"}}
+2025-09-01 22:29:00 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 113
+)
+
+2025-09-01 22:29:02 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5E69912AF4805"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:28."}},"messageTimestamp":"1756740542","status":"PENDING"}}
+2025-09-01 22:29:03 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE561455B4134F1"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:29."}},"messageTimestamp":"1756740543","status":"PENDING"}}
+2025-09-01 22:30:12 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 113
+)
+
+2025-09-01 22:30:15 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5D1D546ED68AC"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:30."}},"messageTimestamp":"1756740615","status":"PENDING"}}
+2025-09-01 22:30:16 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5638528973B1A"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:30."}},"messageTimestamp":"1756740616","status":"PENDING"}}
+2025-09-01 22:37:33 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-01 22:37:35 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5D9BDC8A3F65F"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:37."}},"messageTimestamp":"1756741055","status":"PENDING"}}
+2025-09-01 22:37:36 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5C11CA942FC63"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:37."}},"messageTimestamp":"1756741056","status":"PENDING"}}
+2025-09-01 22:37:37 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5CB0C85D8A71F"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:37."}},"messageTimestamp":"1756741057","status":"PENDING"}}
+2025-09-01 22:37:39 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-01 22:37:41 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5FCB624213F77"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:37."}},"messageTimestamp":"1756741061","status":"PENDING"}}
+2025-09-01 22:37:42 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE544E096ED3D65"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 22:37."}},"messageTimestamp":"1756741062","status":"PENDING"}}
+2025-09-01 22:38:06 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-01 22:38:09 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5F21AD9ED9D26"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen pulang pada 22:38."}},"messageTimestamp":"1756741088","status":"PENDING"}}
+2025-09-01 22:40:49 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-01 22:40:51 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE588C71317A1E0"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen pulang pada 22:40."}},"messageTimestamp":"1756741251","status":"PENDING"}}
+2025-09-01 22:40:51 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE50F07A819559E"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen pulang pada 22:40."}},"messageTimestamp":"1756741252","status":"PENDING"}}
+2025-09-01 22:40:52 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5D7AD6C7E035F"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen pulang pada 22:40."}},"messageTimestamp":"1756741252","status":"PENDING"}}
+2025-09-01 22:40:54 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-01 22:40:56 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE520B810B26833"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen pulang pada 22:40."}},"messageTimestamp":"1756741256","status":"PENDING"}}
+2025-09-01 22:43:08 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-01 22:43:10 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5EA277DB963A3"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen pulang pada 22:43."}},"messageTimestamp":"1756741390","status":"PENDING"}}
+2025-09-01 22:45:33 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-01 22:45:35 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5B8B44391EAE9"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen pulang pada 22:45."}},"messageTimestamp":"1756741535","status":"PENDING"}}
+2025-09-01 23:06:37 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-01 23:06:39 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE50961A8A174E6"},"message":{"extendedTextMessage":{"text":"Terima kasih Andi Pratama kelas 10C, Anda telah absen datang pada 23:06."}},"messageTimestamp":"1756742799","status":"PENDING"}}
+2025-09-01 23:14:43 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5306B49CFFCA6"},"message":{"extendedTextMessage":{"text":"Terima kasih Budi Santoso kelas 12C, Anda telah absen pulang pada 23:14."}},"messageTimestamp":"1756743283","status":"PENDING"}}
+2025-09-01 23:15:25 [SCANQR] Gagal kirim ke 0898564631 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-01 23:15:27 [SCANQR] Gagal kirim ke 0898564631 percobaan 2: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-01 23:15:29 [SCANQR] Gagal kirim ke 0898564631 percobaan 3: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-01 23:15:30 [SCANQR] Gagal total kirim ke 0898564631 setelah 3 percobaan.
+2025-09-01 23:16:48 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE55E8357294A31"},"message":{"extendedTextMessage":{"text":"Terima kasih Nina Safitri kelas 11B, Anda telah absen pulang pada 23:16."}},"messageTimestamp":"1756743408","status":"PENDING"}}
+2025-09-03 23:02:03 [SCANQR] Gagal kirim ke 08888888888 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed!
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-03 23:02:09 [SCANQR] Gagal kirim ke 08888888888 percobaan 2: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed!
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-03 23:02:15 [SCANQR] Gagal kirim ke 08888888888 percobaan 3: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed!
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-03 23:02:16 [SCANQR] Gagal total kirim ke 08888888888 setelah 3 percobaan.
+2025-09-03 23:03:43 [SCANQR] Sukses kirim ke 08985646351 percobaan 1: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE59A252AC30257"},"message":{"extendedTextMessage":{"text":"Terima kasih Ahmad Fauzan kelas X IPS 1, Anda telah absen datang pada 23:03."}},"messageTimestamp":"1756915423","status":"PENDING"}}
+2025-09-03 23:47:37 [SCANQR] Gagal kirim ke 08985646351 percobaan 1: Array
+(
+    [type] => 2
+    [message] => file_get_contents(http://wa.smalista.sch.id/send-message): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+
+    [file] => C:\xampp\htdocs\rfid\app\models\ScanQrAbsenModel.php
+    [line] => 129
+)
+
+2025-09-03 23:47:39 [SCANQR] Sukses kirim ke 08985646351 percobaan 2: {"status":true,"response":{"key":{"remoteJid":"628985646351@s.whatsapp.net","fromMe":true,"id":"BAE5E6909E368551"},"message":{"extendedTextMessage":{"text":"Terima kasih Ahmad Fauzan kelas X IPS 1, Anda telah absen pulang pada 23:47."}},"messageTimestamp":"1756918059","status":"PENDING"}}

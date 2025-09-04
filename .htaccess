@@ -1,0 +1,7 @@
+# Redirect root ke /public/
+RewriteEngine On
+RewriteBase /rfid/
+
+# Jika akses ke root folder rfid (dengan atau tanpa slash), redirect ke /rfid/public/
+RewriteCond %{REQUEST_URI} ^/rfid/?$
+RewriteRule ^/?$ /rfid/public/ [L,R=302]
